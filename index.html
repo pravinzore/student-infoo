@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Centered Yellow Table with Blue Text</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f5f5f5;
+      font-family: Arial, sans-serif;
+    }
+    table {
+      background-color: yellow;
+      color: blue;
+      border-collapse: collapse;
+      width: 420px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 2px solid blue;
+      padding: 12px 16px;
+      text-align: left;
+    }
+    th {
+      background: rgba(255, 255, 0, 0.6);
+      font-weight: bold;
+    }
+    caption {
+      color: blue;
+      font-weight: bold;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <table>
+    <caption>Student Details</caption>
+    <tr>
+      <th>Roll No</th>
+      <td>50</td>
+    </tr>
+    <tr>
+      <th>Name</th>
+      <td>Pravin</td>
+    </tr>
+    <tr>
+      <th>Address</th>
+      <td>Ghatkopar</td>
+    </tr>
+  </table>
+</body>
+</html>
